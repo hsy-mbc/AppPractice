@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".NormalCalculatorFragment">
+
+    <!-- 1. 계산 결과와 숫자를 보여줄 화면 -->
+    <TextView
+        android:id="@+id/textViewResult"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:gravity="end|bottom"
+        android:padding="24dp"
+        android:text="0"
+        android:textSize="60sp"
+        android:textColor="@color/black"/>
+
+    <!-- 2. 버튼들을 담을 격자(Grid) 레이아웃 -->
+    <GridLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:columnCount="4"
+        android:rowCount="5">
+
+        <!-- 버튼들을 여기에 추가할 겁니다 -->
+        <!-- 1번째 줄 -->
+        <Button android:id="@+id/buttonClear" android:text="C" style="@style/CalculatorButton" android:onClick="onClearClick"/>
+        <Button android:id="@+id/buttonDivide" android:text="/" style="@style/CalculatorButton" android:onClick="onOperatorClick"/>
+        <Button android:id="@+id/buttonMultiply" android:text="*" style="@style/CalculatorButton" android:onClick="onOperatorClick"/>
+        <Button android:id="@+id/buttonBackspace" android:text="BS" style="@style/CalculatorButton" android:onClick="onBackspaceClick"/>
+
+        <!-- 2번째 줄 -->
+        <Button android:id="@+id/button7" android:text="7" style="@style/CalculatorButton" android:onClick="onNumberClick"/>
+        <Button android:id="@+id/button8" android:text="8" style="@style/CalculatorButton" android:onClick="onNumberClick"/>
+        <Button android:id="@+id/button9" android:text="9" style="@style/CalculatorButton" android:onClick="onNumberClick"/>
+        <Button android:id="@+id/buttonSubtract" android:text="-" style="@style/CalculatorButton" android:onClick="onOperatorClick"/>
+
+        <!-- 3번째 줄 -->
+        <Button android:id="@+id/button4" android:text="4" style="@style/CalculatorButton" android:onClick="onNumberClick"/>
+        <Button android:id="@+id/button5" android:text="5" style="@style/CalculatorButton" android:onClick="onNumberClick"/>
+        <Button android:id="@+id/button6" android:text="6" style="@style/CalculatorButton" android:onClick="onNumberClick"/>
+        <Button android:id="@+id/buttonAdd" android:text="+" style="@style/CalculatorButton" android:onClick="onOperatorClick"/>
+
+        <!-- 4번째 줄 -->
+        <Button android:id="@+id/button1" android:text="1" style="@style/CalculatorButton" android:onClick="onNumberClick"/>
+        <Button android:id="@+id/button2" android:text="2" style="@style/CalculatorButton" android:onClick="onNumberClick"/>
+        <Button android:id="@+id/button3" android:text="3" style="@style/CalculatorButton" android:onClick="onNumberClick"/>
+        <Button android:id="@+id/buttonEquals" android:text="=" android:layout_rowSpan="2" android:layout_gravity="fill" style="@style/CalculatorButton" android:onClick="onEqualsClick"/>
+
+        <!-- 5번째 줄 -->
+        <Button android:id="@+id/button0" android:text="0" android:layout_columnSpan="3" android:layout_gravity="fill" style="@style/CalculatorButton" android:onClick="onNumberClick"/>
+
+    </GridLayout>
+
+</LinearLayout>

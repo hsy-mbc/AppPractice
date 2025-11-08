@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".ScientificCalculatorFragment">
+
+    <!-- 1. 결과 화면 (NormalCalculatorFragment와 동일) -->
+    <TextView
+        android:id="@+id/textViewResult"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:gravity="end|bottom"
+        android:padding="24dp"
+        android:text="0"
+        android:textColor="@color/black"
+        android:textSize="60sp" />
+
+    <!-- 2. 버튼들을 담을 격자(Grid) 레이아웃 (5열로 변경) -->
+    <GridLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:columnCount="5"
+        android:rowCount="5">
+
+        <!-- 1번째 줄 -->
+        <Button android:id="@+id/buttonSin" android:text="sin" style="@style/ScientificButton" android:onClick="onScientificFunctionClick"/>
+        <Button android:id="@+id/buttonCos" android:text="cos" style="@style/ScientificButton" android:onClick="onScientificFunctionClick"/>
+        <Button android:id="@+id/buttonTan" android:text="tan" style="@style/ScientificButton" android:onClick="onScientificFunctionClick"/>
+        <Button android:id="@+id/buttonLog" android:text="log" style="@style/ScientificButton" android:onClick="onScientificFunctionClick"/>
+        <Button android:id="@+id/buttonLn" android:text="ln" style="@style/ScientificButton" android:onClick="onScientificFunctionClick"/>
+
+        <!-- 2번째 줄 -->
+        <Button android:id="@+id/buttonPi" android:text="π" style="@style/ScientificButton" android:onClick="onConstantClick"/>
+        <Button android:id="@+id/buttonE" android:text="e" style="@style/ScientificButton" android:onClick="onConstantClick"/>
+        <Button android:id="@+id/buttonSqrt" android:text="√" style="@style/ScientificButton" android:onClick="onScientificFunctionClick"/>
+        <Button android:id="@+id/buttonPower" android:text="^" style="@style/ScientificButton" android:onClick="onScientificFunctionClick"/>
+        <Button android:id="@+id/buttonLParen" android:text="(" style="@style/ScientificButton" android:onClick="onNumberClick"/>
+
+
+        <!-- 3번째 줄 (기존 버튼 재활용) -->
+        <Button android:id="@+id/button7" android:text="7" style="@style/ScientificButton" android:onClick="onNumberClick"/>
+        <Button android:id="@+id/button8" android:text="8" style="@style/ScientificButton" android:onClick="onNumberClick"/>
+        <Button android:id="@+id/button9" android:text="9" style="@style/ScientificButton" android:onClick="onNumberClick"/>
+        <Button android:id="@+id/buttonDivide" android:text="/" style="@style/ScientificButton" android:onClick="onOperatorClick"/>
+        <Button android:id="@+id/buttonRParen" android:text=")" style="@style/ScientificButton" android:onClick="onNumberClick"/>
+
+
+        <!-- 4번째 줄 (기존 버튼 재활용) -->
+        <Button android:id="@+id/button4" android:text="4" style="@style/ScientificButton" android:onClick="onNumberClick"/>
+        <Button android:id="@+id/button5" android:text="5" style="@style/ScientificButton" android:onClick="onNumberClick"/>
+        <Button android:id="@+id/button6" android:text="6" style="@style/ScientificButton" android:onClick="onNumberClick"/>
+        <Button android:id="@+id/buttonMultiply" android:text="*" style="@style/ScientificButton" android:onClick="onOperatorClick"/>
+        <Button android:id="@+id/buttonAdd" android:text="+" style="@style/ScientificButton" android:onClick="onOperatorClick"/>
+
+
+        <!-- 5번째 줄 (기존 버튼 재활용) -->
+        <Button android:id="@+id/button1" android:text="1" style="@style/ScientificButton" android:onClick="onNumberClick"/>
+        <Button android:id="@+id/button2" android:text="2" style="@style/ScientificButton" android:onClick="onNumberClick"/>
+        <Button android:id="@+id/button3" android:text="3" style="@style/ScientificButton" android:onClick="onNumberClick"/>
+        <Button android:id="@+id/button0" android:text="0" style="@style/ScientificButton" android:onClick="onNumberClick"/>
+        <Button android:id="@+id/buttonSubtract" android:text="-" style="@style/ScientificButton" android:onClick="onOperatorClick"/>
+
+    </GridLayout>
+
+</LinearLayout>
